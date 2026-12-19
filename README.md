@@ -1,6 +1,6 @@
 # Final DevOps Project
 
-## Student Information
+##  Information
 
 **Name:** HODAYA ILYABAYEV
 
